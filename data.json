@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "topic": "Linux & Bash",
+    "type": "module",
+    "status": "Completed"
+  },
+  {
+    "id": 2,
+    "topic": "Git & GitHub",
+    "type": "module",
+    "status": "Completed"
+  },
+  {
+    "id": 3,
+    "topic": "Docker",
+    "type": "module",
+    "status": "Completed"
+  },
+  {
+    "id": 4,
+    "topic": "Flask & MongoDB Atlas",
+    "type": "assignment",
+    "status": "In progress"
+  },
+  {
+    "id": 5,
+    "topic": "CI/CD with GitHub Actions",
+    "type": "module",
+    "status": "Upcoming"
+  }
+]

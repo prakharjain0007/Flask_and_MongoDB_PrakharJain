@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevOps Assignment — Flask &amp; MongoDB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="card">
+    <h1>Student Registration</h1>
+    <p class="subtitle">Flask &amp; MongoDB Atlas assignment — your data is saved to the <code>submissions</code> collection.</p>
+
+    {% if error %}
+    <div class="alert error" role="alert">
+      <strong>Submission failed:</strong> {{ error }}
+    </div>
+    {% endif %}
+
+    <form action="{{ url_for('submit') }}" method="post">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" placeholder="e.g. Prakhar Jain" value="{{ form.get('name', '') }}" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="e.g. name@example.com" value="{{ form.get('email', '') }}" required>
+
+      <label for="course">Course</label>
+      <input id="course" name="course" type="text" placeholder="e.g. DevOps" value="{{ form.get('course', '') }}">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" placeholder="Anything you want to tell us">{{ form.get('message', '') }}</textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <p class="link-row">Task 1 API: <a href="{{ url_for('api') }}">/api</a></p>
+  </main>
+</body>
+</html>

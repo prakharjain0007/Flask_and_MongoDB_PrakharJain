@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Success — Flask &amp; MongoDB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="card center">
+    <div class="tick">✓</div>
+    <h1>Data submitted successfully</h1>
+    <p class="subtitle">Your record has been saved to MongoDB Atlas.</p>
+    <p class="link-row"><a href="{{ url_for('index') }}">Submit another entry</a> · <a href="{{ url_for('api') }}">View /api</a></p>
+  </main>
+</body>
+</html>
